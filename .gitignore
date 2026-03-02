@@ -1,0 +1,6 @@
+.venvfastapi/
+__pycache__/
+.env
+alembic
+alembic.ini
+uploads
